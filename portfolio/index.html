@@ -922,6 +922,26 @@
     @media print {
       .review-figure,.pipeline-grid,.validation-grid,.supplemental-card { break-inside:avoid; }
     }
+    .coach-routing { margin:3mm 0; }
+    .coach-routing > div { padding:2.4mm; }
+    .coach-routing b { font-size:11px; }
+    .coach-routing span { font-size:10px; line-height:1.5; }
+    .coach-example { margin:3mm 0; }
+    .coach-example img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:10px; }
+    .coach-example figcaption { margin-top:1.5mm; font-size:9.5px; color:var(--muted); line-height:1.6; }
+    .coach-design-grid { display:grid; grid-template-columns:1fr 1fr; gap:3mm; }
+    #fcoach-coach .coach-design-grid .card { padding:3mm; }
+    #fcoach-coach .coach-design-grid p { font-size:10.5px; line-height:1.65; }
+    #fcoach-coach .source-note { margin-top:3mm; padding-top:2mm; }
+    .coach-validation { margin-top:3mm; padding:3mm; background:var(--accent-soft); border:1px solid var(--line); border-radius:10px; }
+    .coach-validation h3 { margin-bottom:1.5mm; font-size:11px; color:var(--accent); }
+    .coach-validation p { font-size:10.5px; line-height:1.65; }
+    .coach-validation small { display:block; margin-top:1.5mm; font-size:9px; line-height:1.6; color:var(--muted); }
+    @media screen and (max-width:560px) {
+      .coach-design-grid { grid-template-columns:minmax(0,1fr); }
+      .coach-example figcaption,.coach-validation small { font-size:11px; }
+      #fcoach-coach .coach-design-grid p,.coach-validation p { font-size:13px; }
+    }
   </style>
 </head>
 <body>
@@ -968,9 +988,9 @@
           <span class="project-highlight-description">상담 대화 흐름과 챗봇·커뮤니티 화면 구현. 2025 창의설계경진대회 팀 최우수상</span>
         </a></li>
         <li><a class="project-highlight" href="#fcoach" data-project="fcoach">
-          <strong>FCOACH · 개인 운영 서비스</strong>
+          <strong>FCOACH · 경기 분석과 COACH톡</strong>
           <span class="project-period"><time datetime="2026-03">2026.03</time> – 현재</span>
-          <span class="project-highlight-description">경기 로그 수집·집계부터 분석 API, 사용자 화면, 배포·운영까지 직접 구현</span>
+          <span class="project-highlight-description">경기 분석에 Qwen3.5 4B 의도 분류와 공식 자료 검색을 연결하고, Mac mini에서 모델을 자체 호스팅</span>
         </a></li>
         <li><a class="project-highlight" href="#movie" data-project="movie">
           <strong>Movie Recommendation · 추천 순위</strong>
@@ -994,7 +1014,7 @@
           </div>
           <div class="competency-item">
             <strong>API 구현과 서비스 운영</strong>
-            <p>분석 로직을 FastAPI와 Next.js로 연결하고, 캐시 재사용 시 경기 상세 호출 수를 검증했습니다.</p>
+            <p>경기 분석 API·화면과 Qwen 의도 분류를 연결했습니다. 모델 추론과 데이터 조회를 나눠 서비스로 운영했습니다.</p>
           </div>
         </div>
       </div>
@@ -1006,7 +1026,7 @@
         <div class="tool-rows">
           <div class="tool-row">
             <strong>AI / ML</strong>
-            <ul class="skill-tags"><li>RAG</li><li>Prompt Engineering</li><li>PyTorch</li><li>CatBoost</li></ul>
+            <ul class="skill-tags"><li>RAG</li><li>Prompt Engineering</li><li>Qwen3.5 4B</li><li>Ollama</li><li>PyTorch</li><li>CatBoost</li></ul>
           </div>
           <div class="tool-row">
             <strong>데이터 분석</strong>
@@ -1020,7 +1040,7 @@
       </div>
     </div>
     </div>
-    <div class="footer">김민재 · 포트폴리오 <span>01 / 09</span></div>
+    <div class="footer">김민재 · 포트폴리오 <span>01 / 10</span></div>
   </section>
 
 <section class="project-group" id="project-rmse" data-project="rmse" aria-labelledby="group-rmse-title">
@@ -1088,7 +1108,7 @@
     </div>
     <div class="source-note"><a class="text-link" href="https://github.com/minzai0116/pro-recsys-finalproject-recsys-06/blob/main/docs/assets/recsys-architecture.png" target="_blank" rel="noopener noreferrer">팀 아키텍처 원본 ↗</a> · <a class="text-link" href="https://github.com/minzai0116/pro-recsys-finalproject-recsys-06/blob/e7cfc989b57103e30057a7a12246a3cfa6e52d1e/service/retriever/base/tests/test_query_category.py" target="_blank" rel="noopener noreferrer">품목 필터 규칙 ↗</a> · <a class="text-link" href="#rmse-query">시연 조건이 검색 입력으로 바뀌는 과정 →</a></div>
     </div>
-    <div class="footer"><span class="footer-project">01 · RMSE</span> <span>02 / 09</span></div>
+    <div class="footer"><span class="footer-project">01 · RMSE</span> <span>02 / 10</span></div>
   </section><section class="page case-page" id="rmse-design">
     <div class="project-page-label"><span class="page-project-name">01 · RMSE</span><span>2 / 2 · 모델 선택과 대화 설계</span></div><div class="page-content">
       <p class="eyebrow">모델 선택과 대화 설계</p>
@@ -1124,7 +1144,7 @@
 
       <div class="source-note">구현 근거: <a href="https://github.com/minzai0116/pro-recsys-finalproject-recsys-06/blob/b7955302102e208a938203030f7dd5c9d331c366/service/llm-api/base/llm_api.py" target="_blank" rel="noopener noreferrer">모델 역할·재시도</a> · <a href="https://github.com/minzai0116/pro-recsys-finalproject-recsys-06/blob/b7955302102e208a938203030f7dd5c9d331c366/service/llm-api/base/prompts/v2/extract.yaml" target="_blank" rel="noopener noreferrer">검색어 추출 프롬프트</a> · 모델 특성: <a href="https://developers.openai.com/api/docs/models/gpt-4o-mini" target="_blank" rel="noopener noreferrer">OpenAI 공식 문서</a> / <a href="https://guide.ncloud-docs.com/docs/clovastudio-model" target="_blank" rel="noopener noreferrer">NAVER Cloud 공식 문서</a><br>LLM 구현: feature/llm-api-base 브랜치 · 모델 특성과 실제 사용 기능을 구분해 기술</div>
     </div>
-    <div class="footer"><span class="footer-project">01 · RMSE</span> <span>03 / 09</span></div>
+    <div class="footer"><span class="footer-project">01 · RMSE</span> <span>03 / 10</span></div>
   </section>
     </section>
 
@@ -1172,7 +1192,7 @@
     </div>
     <div class="case-links"><a href="#sound-design">Supervisor 구조와 프로젝트 성과 →</a></div>
     </div>
-    <div class="footer"><span class="footer-project">02 · Sound_of_Heart</span> <span>04 / 09</span></div>
+    <div class="footer"><span class="footer-project">02 · Sound_of_Heart</span> <span>04 / 10</span></div>
   </section><section class="page case-page" id="sound-design">
     <div class="project-page-label"><span class="page-project-name">02 · Sound_of_Heart</span><span>2 / 2 · Supervisor 구조와 평가</span></div><div class="page-content">
       <p class="eyebrow">Supervisor 구조와 평가</p>
@@ -1218,22 +1238,22 @@
 
       <div class="source-note">근거: <a href="https://github.com/minzai0116/Sound_of_Heart/blob/ef8cee9c7d83419a434ae5f200d4ec4b9db5a1af/model/chat.py" target="_blank" rel="noopener noreferrer">모델 설정·번역 경로</a> · <a href="https://github.com/minzai0116/Sound_of_Heart/blob/ef8cee9c7d83419a434ae5f200d4ec4b9db5a1af/model/agents/counselor.py" target="_blank" rel="noopener noreferrer">전략 선택·세션 상태</a> · <a href="https://github.com/minzai0116/Sound_of_Heart/blob/ef8cee9c7d83419a434ae5f200d4ec4b9db5a1af/model/agents/supervisor_cbt.py" target="_blank" rel="noopener noreferrer">기억 검색</a> · <a href="https://github.com/minzai0116/Sound_of_Heart/blob/ef8cee9c7d83419a434ae5f200d4ec4b9db5a1af/model/README.md" target="_blank" rel="noopener noreferrer">팀 평가 보고</a> · <a href="https://developers.openai.com/api/docs/models/gpt-4o-mini" target="_blank" rel="noopener noreferrer">모델 공식 문서</a></div>
     </div>
-    <div class="footer"><span class="footer-project">02 · Sound_of_Heart</span> <span>05 / 09</span></div>
+    <div class="footer"><span class="footer-project">02 · Sound_of_Heart</span> <span>05 / 10</span></div>
   </section>
     </section>
 
 <section class="project-group" id="project-fcoach" data-project="fcoach" aria-labelledby="group-fcoach-title">
-      <header class="project-divider"><span class="project-index">03</span><div><h2 id="group-fcoach-title">FCOACH</h2><p>경기 데이터 분석 · 개인 운영 서비스</p></div><span class="project-length">2 pages</span></header>
-      <section class="page case-page" id="fcoach"><div class="project-page-label"><span class="page-project-name">03 · FCOACH</span><span>1 / 2 · 문제 정의와 기술 설계</span></div><div class="page-content">
+      <header class="project-divider"><span class="project-index">03</span><div><h2 id="group-fcoach-title">FCOACH</h2><p>경기 데이터 분석과 대화형 코칭 · 개인 운영 서비스</p></div><span class="project-length">3 pages</span></header>
+      <section class="page case-page" id="fcoach"><div class="project-page-label"><span class="page-project-name">03 · FCOACH</span><span>1 / 3 · 문제 정의와 기술 설계</span></div><div class="page-content">
 
     <p class="eyebrow">문제 정의와 기술 설계</p>
     <h2 class="case-title">경기 결과에서 플레이 개선 방향까지</h2>
-    <p class="case-subtitle">최근 경기 기록을 모아 팀·선수별 플레이를 분석하고 랭커와 비교하는 서비스</p>
+    <p class="case-subtitle">최근 경기 분석·랭커 비교에 선수 추천과 공식 자료 기반 COACH톡을 연결한 서비스</p>
     <div class="overview-table compact-overview">
   <div class="key">구분</div><div>FC Online 경기 데이터 분석 · 개인 운영 프로젝트</div>
   <div class="key">기간</div><div>2026.03 - 현재</div>
-  <div class="key">사용 기술</div><div>Nexon Open API, Python, FastAPI, Next.js, TypeScript, SQLite, Redis, Vercel</div>
-  <div class="key">역할</div><div>서비스 기획, 데이터 수집·정규화, 분석 API·웹 화면 구현, 배포 및 운영</div>
+  <div class="key">사용 기술</div><div>Qwen3.5 4B, Ollama, Python, FastAPI, Next.js, TypeScript, Redis, SQLite, Vercel, Cloudflare Workers VPC</div>
+  <div class="key">역할</div><div>기획, 데이터·분석 API, 챗봇 라우팅·대화 상태·근거 검색, 웹 화면, 모델 자체 호스팅과 운영</div>
 </div>
     <div class="card contribution-card">
       <h3>개발한 이유</h3>
@@ -1252,10 +1272,55 @@
       <h3>먼저 점검할 영역과 패스 유형을 보여주다</h3>
       <p>랭커 상위 10% 경계를 기준으로 서로 다른 지표를 점수로 환산해 먼저 점검할 영역을 찾게 했습니다. 팀 패스 화면에서는 사용 비중과 실패 비중을 나란히 표시해, 긴 패스처럼 시도는 적어도 실패가 집중되는 유형을 찾을 수 있습니다.</p>
     </div>
-    <div class="case-links"><a class="text-link" href="https://fcoach.fun" target="_blank" rel="noopener noreferrer">서비스 보기 ↗</a><a href="#fcoach-design">구현 난점과 해결 과정 →</a></div>
+    <div class="case-links"><a class="text-link" href="https://fcoach.fun" target="_blank" rel="noopener noreferrer">서비스 보기 ↗</a><a href="#fcoach-coach">COACH톡의 모델 역할과 검증</a><a href="#fcoach-design">수집·집계 문제 해결</a></div>
     <div class="source-note"><a class="text-link" href="https://github.com/minzai0116/fcoach/blob/329cc4be5c34355b17e39835940550de3828b4bf/apps/api/app/services/domain_scores.py" target="_blank" rel="noopener noreferrer">점수 산정</a> · <a class="text-link" href="https://github.com/minzai0116/fcoach/blob/329cc4be5c34355b17e39835940550de3828b4bf/apps/api/app/services/score_specs.py" target="_blank" rel="noopener noreferrer">지표별 가중치</a> · <a class="text-link" href="https://github.com/minzai0116/fcoach/blob/329cc4be5c34355b17e39835940550de3828b4bf/apps/api/app/services/analysis_inputs.py" target="_blank" rel="noopener noreferrer">경기·피드 조회</a></div>
 
-    </div><div class="footer"><span class="footer-project">03 · FCOACH</span> <span>06 / 09</span></div></section><section class="page case-page" id="fcoach-design"><div class="project-page-label"><span class="page-project-name">03 · FCOACH</span><span>2 / 2 · 구현 난점과 해결</span></div><div class="page-content">
+    </div><div class="footer"><span class="footer-project">03 · FCOACH</span> <span>06 / 10</span></div></section>
+    <section class="page case-page" id="fcoach-coach">
+      <div class="project-page-label"><span class="page-project-name">03 · FCOACH</span><span>2 / 3 · COACH톡 설계와 검증</span></div>
+      <div class="page-content">
+        <p class="eyebrow">LLM을 분석·추천 기능에 연결하기</p>
+        <h2 class="case-title">질문은 의도로, 답변은 조회한 근거로</h2>
+        <p class="case-subtitle">Qwen3.5 4B · 한국어 의도 분류, 조건을 이어받는 대화, 공식 자료와 계산 결과의 연결</p>
+
+        <div class="card contribution-card">
+          <h3>왜 Qwen3.5 4B를 이 역할에 썼는가</h3>
+          <p>선수 시세·능력치·확률은 최신 자료를 조회하고 계산해야 합니다. 모델에는 의도·후보 번호·설명 초점 등 <strong>5개 필드의 JSON 분류</strong>를 맡겼습니다. 개인 운영 비용을 고려해 <strong>Qwen3.5 4B를 Mac mini의 Ollama로 자체 호스팅</strong>하고, Vercel API에서 인증된 Cloudflare Workers VPC 경로로 연결했습니다.</p>
+        </div>
+
+        <div class="pipeline-grid coach-routing" aria-label="COACH톡 질문 처리 순서">
+          <div><b>질문과 관련 문맥</b><span>현재 후보·경기 분석<br>이어 묻기 조건 확인</span></div>
+          <div><b>규칙 + Qwen 분류</b><span>명확한 요청은 직접 처리<br>해석이 필요한 요청은 JSON</span></div>
+          <div><b>검색·계산 함수</b><span>카드·시세·전술 조회<br>스키마와 실제 조건 검증</span></div>
+          <div><b>근거가 보이는 응답</b><span>비교 수치·선수 카드<br>공식 자료 출처 표시</span></div>
+        </div>
+
+        <figure class="coach-example">
+          <a href="../assets/fcoach-coach-followup.jpg" target="_blank" rel="noopener noreferrer" aria-label="COACH톡 후속 비교 화면 원본 열기"><img src="../assets/fcoach-coach-followup.jpg" width="1160" height="450" alt="호돈과 카카의 8강 비교 후 그럼 둘 다 10강이면이라는 질문에 같은 선수의 10강 능력치와 가격을 다시 비교해 카카를 추천한 COACH톡 화면"></a>
+          <figcaption><strong>실제 후속 대화 · 2026.11.28 조회</strong> 호돈·카카 8강 비교 뒤 “그럼 둘 다 10강이면?”에 같은 카드의 강화 단계만 바꿔 재조회했습니다. 8강에서는 호돈, 10강에서는 카카를 추천했습니다. 시세는 조회 당시 값입니다.</figcaption>
+        </figure>
+
+        <div class="coach-design-grid">
+          <div class="card">
+            <h3>수치와 공식 근거를 어떻게 맞췄는가</h3>
+            <p>시세·급여·능력치 차이는 서버 함수로 계산하고, 특성·패치·게임 가이드는 공식 자료의 키워드·주제로 검색해 출처와 연결했습니다. 모델 출력은 허용한 필드·선택값을 검증해 처리합니다.</p>
+          </div>
+          <div class="card">
+            <h3>후속 질문이 이전 조건에 묶이는 문제</h3>
+            <p>카드 ID·예산·강화 조건은 Redis에 30분간 보관합니다. 이어 묻기에서 필요한 조건만 재사용하고, 새 주제로 바뀌면 문맥을 비웁니다. 경기 근거도 같은 피드·선수·강화·포지션인지 확인합니다.</p>
+          </div>
+        </div>
+
+        <div class="coach-validation">
+          <h3>분류 성능과 대화 상태를 따로 검증</h3>
+          <p><strong>고정 합성 질문 43건 모두 기대 분류 일치</strong> · 첫 응답 3.02초, 동시 요청 6개에서 p95 1.29초를 기록했습니다. 후속 카드 유지·주제 변경·잘못된 JSON·추론 실패는 자동 테스트로 점검했습니다.</p>
+          <small>2026.11.26 로컬 M4 Pro 24GB · Ollama 동시 처리 1 / 대기열 3. 43건은 5개 합성 질문을 반복한 측정입니다. 지연은 모델 분류 경로의 측정이며 운영 서비스 전체 답변 지연과는 측정 범위가 다릅니다.</small>
+        </div>
+        <div class="source-note"><a href="https://github.com/minzai0116/fcoach/blob/51270d0/apps/api/app/services/scout_coach.py" target="_blank" rel="noopener noreferrer">의도 분류·응답 연결</a> · <a href="https://github.com/minzai0116/fcoach/blob/51270d0/apps/api/app/services/scout_inference.py" target="_blank" rel="noopener noreferrer">JSON 검증·추론 제어</a> · <a href="https://github.com/minzai0116/fcoach/blob/51270d0/apps/api/tests/test_scout_coach.py" target="_blank" rel="noopener noreferrer">문맥 회귀 테스트</a> · <a href="https://github.com/minzai0116/fcoach/blob/51270d0/docs/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">모델 배포·측정 기록</a> · <a href="https://fcoach.fun/coach" target="_blank" rel="noopener noreferrer">COACH톡 사용하기</a></div>
+      </div>
+      <div class="footer"><span class="footer-project">03 · FCOACH</span><span>07 / 10</span></div>
+    </section>
+    <section class="page case-page" id="fcoach-design"><div class="project-page-label"><span class="page-project-name">03 · FCOACH</span><span>3 / 3 · 구현 난점과 해결</span></div><div class="page-content">
 
     <p class="eyebrow">구현 난점과 해결</p>
     <h2 class="case-title">수집을 줄이고 비교 기준을 맞추다</h2>
@@ -1283,7 +1348,7 @@
     </div>
     <div class="source-note"><a class="text-link" href="https://github.com/minzai0116/fcoach/blob/329cc4be5c34355b17e39835940550de3828b4bf/docs/analysis-performance.md" target="_blank" rel="noopener noreferrer">조회 설계</a> · <a class="text-link" href="https://github.com/minzai0116/fcoach/blob/2844e21107d4ae3fae546b7f288376979c116c20/apps/api/tests/test_parallel_analysis.py" target="_blank" rel="noopener noreferrer">증분 조회 테스트 ↗</a> · <a class="text-link" href="https://github.com/minzai0116/fcoach/blob/329cc4be5c34355b17e39835940550de3828b4bf/apps/web/lib/trendPeriods.ts" target="_blank" rel="noopener noreferrer">전후 구간 집계</a></div>
 
-    </div><div class="footer"><span class="footer-project">03 · FCOACH</span> <span>07 / 09</span></div></section>
+    </div><div class="footer"><span class="footer-project">03 · FCOACH</span> <span>08 / 10</span></div></section>
     </section>
 
 <section class="project-group" id="project-movie" data-project="movie" aria-labelledby="group-movie-title">
@@ -1374,7 +1439,7 @@
       </div>
     </div>
     </div>
-    <div class="footer"><span class="footer-project">04 · Movie Recommendation</span> <span>08 / 09</span></div>
+    <div class="footer"><span class="footer-project">04 · Movie Recommendation</span> <span>09 / 10</span></div>
   </section>
     </section>
 
@@ -1448,7 +1513,7 @@
     </div>
 
     </div>
-    <div class="footer"><span class="footer-project">+ · 추가 프로젝트</span> <span>09 / 09</span></div>
+    <div class="footer"><span class="footer-project">+ · 추가 프로젝트</span> <span>10 / 10</span></div>
   </section>
     </section>
 

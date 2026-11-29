@@ -216,7 +216,7 @@
       <ul class="compact-list">
         <li><strong>LLM·검색 설계</strong> 사용자 요청의 정보가 부족하면 추가 질문을 하고, 조건이 모이면 영문 검색어와 품목 필터를 생성하는 흐름을 설계했습니다.</li>
         <li><strong>추천 피처 설계·평가</strong> 시청 이력에서 장르·인기도 피처를 구성했습니다. 팀은 피처 제거와 재정렬 전후 실험으로 추천 품질을 비교했습니다.</li>
-        <li><strong>API 구현·운영</strong> FastAPI와 Next.js로 경기 분석 서비스를 구축·배포하고, Redis 캐시를 재사용해 중복 조회를 줄였습니다.</li>
+        <li><strong>서비스 구현·모델 운영</strong> 경기 분석 API와 Qwen 의도 분류를 연결하고, 웹 서비스 배포와 모델 자체 호스팅을 직접 수행했습니다.</li>
       </ul>
     </section>
 
@@ -264,15 +264,16 @@
           <strong>FCOACH</strong>
           2026.03 - 현재
           <span>개인 프로젝트 · 운영 중</span>
-          <span class="tag">Python · SQL · FastAPI</span>
+          <span class="tag">Qwen3.5 4B · FastAPI</span>
           <span class="link-row"><a href="https://fcoach.fun">서비스 링크</a> · <a href="https://github.com/minzai0116/fcoach">GitHub 링크</a></span>
         </div>
         <div class="entry-main">
-          <p>FC Online 경기 기록에서 플레이 습관과 개선 방향을 보여주는 개인 운영 서비스</p>
+          <p>경기 분석과 근거 기반 대화형 비교·추천을 제공하는 개인 운영 서비스</p>
           <ul>
             <li>경기 데이터 수집·정규화, FastAPI 분석 API와 Next.js 화면 구현, Vercel 배포·운영을 직접 수행</li>
+            <li>Qwen3.5 4B의 JSON 의도 분류를 공식 자료 검색·수치 계산 함수에 연결</li>
+            <li>Redis로 후속 대화 조건 관리, Mac mini·Ollama·Cloudflare Workers VPC로 모델 자체 호스팅</li>
             <li>기존 57경기를 캐시한 테스트에서 동일한 59경기를 구성하면서 상세 API 호출을 59회에서 2회로 줄임</li>
-            <li>SQLite와 Redis로 기능별 이용·오류 건수와 같은 기간에 검색과 분석을 모두 이용한 브라우저 수를 집계</li>
           </ul>
         </div>
       </article>
@@ -301,7 +302,7 @@
         <h2 class="section-title">기술 스택</h2>
         <div class="skill-grid">
           <div class="label">LLM/검색</div>
-          <div class="value">HyperCLOVA X (HCX-005), GPT-4o mini, 프롬프트 설계, 벡터 검색, RAG</div>
+          <div class="value">HyperCLOVA X (HCX-005), GPT-4o mini, Qwen3.5 4B, Ollama, 프롬프트 설계, 벡터 검색, RAG</div>
           <div class="label">ML/추천</div>
           <div class="value">Python, PyTorch, CatBoost, RecBole, scikit-learn</div>
           <div class="label">데이터</div>
@@ -309,7 +310,7 @@
           <div class="label">서비스</div>
           <div class="value">FastAPI, Next.js, React</div>
           <div class="label">협업/배포</div>
-          <div class="value">Git, GitHub Actions, Docker, Vercel</div>
+          <div class="value">Git, GitHub Actions, Docker, Vercel, Cloudflare Workers VPC</div>
         </div>
       </div>
       <div>
