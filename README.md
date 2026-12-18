@@ -14,5 +14,5 @@
 
 ## 소개
 
-- 사용자 행동 분석, SQL 기반 지표 집계, 핵심 지표·서비스 이용 흐름 설계, 추천/리랭킹, 데이터 기반 서비스 구현 경험을 중심으로 구성했습니다.
-- 데이터 분석·서비스 직무 기준으로 `fcoach`, `Movie Recommendation`, `RMSE`, `Sound_of_Heart` 순서로 정리했습니다.
+- 프롬프트·파이프라인 설계, 데이터 가공, API·웹 구현과 배포·운영 경험을 중심으로 구성했습니다.
+- AI 서비스 개발 직무 기준으로 `FCOACH`, `Sound_of_Heart`, `RMSE`, `Movie Recommendation` 순서로 정리했습니다.
